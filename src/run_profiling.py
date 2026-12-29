@@ -3,7 +3,7 @@
 Run with:  python src/run_profiling.py
 """
 
-from database import PROJECT, connect_in_memory, load_raw, run_sql_file
+from database import PROJECT, connect_in_memory, load_raw, markdown_table, run_sql_file
 
 OUTPUTS = PROJECT / "outputs"
 REPORT = PROJECT / "docs" / "data_profile.md"
@@ -36,16 +36,6 @@ def build_profile(con):
     run_sql_file(con, "01_profile_tables.sql")
     run_sql_file(con, "02_profile_problems.sql")
     profile_columns(con)
-
-
-def markdown_table(con, query):
-    result = con.execute(query)
-    headings = [column[0] for column in result.description]
-    lines = ["| " + " | ".join(headings) + " |", "|" + "---|" * len(headings)]
-    for row in result.fetchall():
-        cells = ["" if value is None else f"{value:,}" if not isinstance(value, str) else value for value in row]
-        lines.append("| " + " | ".join(cells) + " |")
-    return "\n".join(lines)
 
 
 def write_report(con):

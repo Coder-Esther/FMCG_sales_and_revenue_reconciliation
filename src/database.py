@@ -7,6 +7,7 @@ import duckdb
 PROJECT = Path(__file__).resolve().parent.parent
 RAW_FOLDER = PROJECT / "data" / "raw"
 SQL_FOLDER = PROJECT / "sql"
+DATABASE_FILE = PROJECT / "fmcg.duckdb"
 
 
 def load_raw(con):
@@ -33,3 +34,23 @@ def run_sql_file(con, file_name):
 def connect_in_memory():
     """Open a temporary database that disappears when the script ends."""
     return duckdb.connect()
+
+
+def connect_new_file():
+    """Start a fresh project database, replacing the old one.
+
+    This is safe because the database is always rebuilt from the raw files.
+    """
+    DATABASE_FILE.unlink(missing_ok=True)
+    return duckdb.connect(str(DATABASE_FILE))
+
+
+def markdown_table(con, query):
+    """Turn a query result into a Markdown table."""
+    result = con.execute(query)
+    headings = [column[0] for column in result.description]
+    lines = ["| " + " | ".join(headings) + " |", "|" + "---|" * len(headings)]
+    for row in result.fetchall():
+        cells = ["" if value is None else f"{value:,}" if not isinstance(value, str) else value for value in row]
+        lines.append("| " + " | ".join(cells) + " |")
+    return "\n".join(lines)

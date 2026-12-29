@@ -4,7 +4,7 @@
 
 An FMCG distributor's sales, warehouse and payment records disagree. This project works out what was really sold, what was paid, who still owes money and where money is being lost.
 
-**Status:** stage 2 of 11 (data profiling) is complete. The problems are listed in [docs/data_profile.md](docs/data_profile.md). Nothing has been fixed yet.
+**Status:** stage 3 of 11 (cleaning) is complete. See the [problems found](docs/data_profile.md) and the [cleaning log](docs/cleaning_log.md). The reconciliation has not started yet.
 
 ## Set up (Windows PowerShell, Python 3.14)
 
@@ -18,6 +18,7 @@ py -3.14 -m venv .venv
 
 ```powershell
 .venv\Scripts\python src/run_profiling.py
+.venv\Scripts\python src/run_cleaning.py
 ```
 
 ## Folders
