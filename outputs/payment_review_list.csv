@@ -1,0 +1,2 @@
+payment_id,channel,payment_date,distributor_id,distributor_name,typed_reference,amount,possible_invoices,reason
+TYYBJSUW7C,Bank,2025-12-30,D014,Makini Enterprises Ltd,,37819.5,1,INV-2025-02694 could be a part payment (60% or 40%)

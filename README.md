@@ -4,7 +4,7 @@
 
 An FMCG distributor's sales, warehouse and payment records disagree. This project works out what was really sold, what was paid, who still owes money and where money is being lost.
 
-**Status:** stage 4 of 11 (sales checks) is complete. See the [problems found](docs/data_profile.md), the [cleaning log](docs/cleaning_log.md) and the [sales checks](docs/sales_checks.md). Payments have not been matched yet.
+**Status:** stage 5 of 11 (payment matching) is complete. See the [problems found](docs/data_profile.md), the [cleaning log](docs/cleaning_log.md), the [sales checks](docs/sales_checks.md) and the [payment matching](docs/payment_matching.md). The amount owed has not been calculated yet.
 
 ## Set up (Windows PowerShell, Python 3.14)
 
@@ -20,6 +20,7 @@ py -3.14 -m venv .venv
 .venv\Scripts\python src/run_profiling.py
 .venv\Scripts\python src/run_cleaning.py
 .venv\Scripts\python src/run_sales_checks.py
+.venv\Scripts\python src/run_payment_matching.py
 ```
 
 ## Folders
