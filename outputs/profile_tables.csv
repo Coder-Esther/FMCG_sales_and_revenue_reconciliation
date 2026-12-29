@@ -1,0 +1,10 @@
+table_name,expected_key,row_count,distinct_keys,key_repeats
+sales_invoices,invoice_no + product_code,10862,10802,60
+deliveries,delivery_note_no + product_code,10611,10611,0
+mpesa_payments,transaction_code,1527,1502,25
+bank_payments,bank_reference,1396,1396,0
+monthly_targets,month + distributor_id,480,480,0
+credit_notes,credit_note_no,195,195,0
+price_list,product_code + effective_from,46,46,0
+distributors,distributor_id,40,40,0
+products,product_code,30,30,0

@@ -1,0 +1,51 @@
+table_name,column_name,blanks,stray_spaces,distinct_values,lowest_text,highest_text
+bank_payments,bank_reference,0,0,1396,T00CSYQLR3,TZY2MFTF4W
+bank_payments,value_date,0,0,332,2025-01-13,2025-12-31
+bank_payments,narration,0,0,1379,CHQ DEP AMANI WHOLESALERS LTD INV-2025-00509,RTGS zawadi enterprises ltd INV-2025-02163
+bank_payments,credit_amount,0,0,1378,100263.0,99826.0
+credit_notes,credit_note_no,0,0,195,CN-0001,CN-0195
+credit_notes,date,0,0,145,2025-01-04,2025-12-31
+credit_notes,invoice_no,0,0,195,INV-2025-00003,INV-2025-02965
+credit_notes,product_code,0,0,30,P001,P030
+credit_notes,qty_cases,0,0,13,1,9
+credit_notes,amount,0,0,166,10080.0,9918.0
+credit_notes,reason,0,0,4,Customer return,Short delivery
+deliveries,delivery_note_no,0,0,3038,DN-00001,DN-03038
+deliveries,delivery_date,0,0,364,2025-01-02,2025-12-31
+deliveries,invoice_no,12,0,3027,,INV-2025-03043
+deliveries,distributor_id,0,0,40,D001,D040
+deliveries,product_code,0,0,30,P001,P030
+deliveries,qty_delivered,0,0,99,1,99
+distributors,distributor_id,0,0,40,D001,D040
+distributors,distributor_name,0,0,40,Amani Wholesalers Ltd,Zawadi Enterprises Ltd
+distributors,county,0,0,12,Kajiado,Uasin Gishu
+distributors,region,0,0,6,Central,Western
+distributors,sales_rep,0,0,10,REP01,REP10
+distributors,credit_days,0,0,3,14,45
+distributors,approved_discount_pct,0,0,4,0,5
+monthly_targets,month,0,0,12,2025-01,2025-12
+monthly_targets,distributor_id,0,0,40,D001,D040
+monthly_targets,sales_target,0,0,238,100000,998000
+mpesa_payments,transaction_code,0,0,1502,T00H30VJO3,TZZO7PK54Y
+mpesa_payments,completed_date,0,0,330,2025-01-20,2025-12-31
+mpesa_payments,payer_name,0,34,187,  Amani Wholesalers Ltd,zawadi enterprises ltd
+mpesa_payments,account_reference,24,0,1364,,inv-2025-02597
+mpesa_payments,amount,0,0,1440,100006.5,99960.0
+mpesa_payments,status,0,0,2,Completed,Reversed
+price_list,product_code,0,0,30,P001,P030
+price_list,effective_from,0,0,2,2025-01-01,2025-07-01
+price_list,list_price_per_case,0,0,43,1240,690
+products,product_code,0,0,30,P001,P030
+products,product_name,0,0,30,Bar Soap 800g x10,White Sugar 1kg x20
+products,category,0,0,7,Beverages,Sugar
+products,unit_cost,0,0,30,1052,548
+sales_invoices,invoice_no,0,0,3077,INV-2025-00001,INV-2025-03077
+sales_invoices,invoice_date,0,0,314,01/09/2025,31/12/2025
+sales_invoices,distributor_id,0,0,40,D001,D040
+sales_invoices,distributor_name,0,149,192,  Amani Wholesalers Ltd,zawadi distributors ltd
+sales_invoices,sales_rep,0,0,10,REP01,REP10
+sales_invoices,product_code,0,0,30,P001,P030
+sales_invoices,qty_cases,15,0,100,,99
+sales_invoices,unit_price,0,0,43,1240,690
+sales_invoices,discount_pct,0,0,10,0,8
+sales_invoices,line_total,0,0,3252,100077.6,99960.0

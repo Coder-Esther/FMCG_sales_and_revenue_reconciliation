@@ -1,0 +1,23 @@
+check_no,table_name,kind,problem,rows_affected,kes_value
+1,sales_invoices,Error,"Invoice line appears more than once, identical in every column",60,1556078.0
+2,sales_invoices,Investigate,"Whole invoice repeated under a new number within 1 day, with no delivery (count is invoices)",18,3066172.8
+3,sales_invoices,Error,Quantity is blank,15,525788.4
+4,sales_invoices,Format,Date written as day/month/year instead of year-month-day,3979,
+5,sales_invoices,Format,Distributor name differs from the distributors file,919,
+6,deliveries,Error,Invoice number is blank,12,
+7,sales_invoices,Investigate,"Invoice has no delivery, excluding check 2 (count is invoices)",33,4674458.8
+8,mpesa_payments,Error,"Receipt appears more than once, identical in every column",25,1196975.3
+9,mpesa_payments,Error,"Receipt was reversed, so the money was not kept",10,647250.9
+10,mpesa_payments,Error,Account reference is blank,23,1610426.4
+11,mpesa_payments,Format,Account reference is not an exact invoice number,74,4860355.34
+12,mpesa_payments,Format,Payer name differs from the distributors file,230,
+13,bank_payments,Error,Narration has no invoice number,17,3082319.6
+14,bank_payments,Format,Narration has an invoice number that is not exact,46,7747301.54
+15,bank_payments,Format,Payer name in narration differs from the distributors file,180,
+16,mpesa + bank,Investigate,"Second receipt for the same invoice and amount, with a different code",15,1466741.92
+17,sales_invoices,Expected clear,"Date, price, discount or total cannot be read",0,
+18,all payments,Expected clear,"Amount cannot be read, or is zero or negative",0,
+19,sales_invoices,Expected clear,Distributor or product code does not exist,0,
+20,deliveries,Expected clear,Filled-in invoice number does not exist in sales,0,
+21,credit_notes,Expected clear,Invoice number does not exist in sales,0,
+22,sales_invoices,Expected clear,One invoice has two dates or two customers,0,
