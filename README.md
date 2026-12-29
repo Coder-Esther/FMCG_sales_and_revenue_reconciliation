@@ -4,7 +4,7 @@
 
 An FMCG distributor's sales, warehouse and payment records disagree. This project works out what was really sold, what was paid, who still owes money and where money is being lost.
 
-**Status:** stage 7 of 11 (exceptions and debt) is complete. See the [problems found](docs/data_profile.md), the [cleaning log](docs/cleaning_log.md), the [sales checks](docs/sales_checks.md), the [payment matching](docs/payment_matching.md), the [reconciliation](docs/reconciliation.md) and the [exceptions and overdue debt](docs/exceptions_and_debt.md).
+**Status:** stage 8 of 11 (performance) is complete. See the [problems found](docs/data_profile.md), the [cleaning log](docs/cleaning_log.md), the [sales checks](docs/sales_checks.md), the [payment matching](docs/payment_matching.md), the [reconciliation](docs/reconciliation.md), the [exceptions and overdue debt](docs/exceptions_and_debt.md) and the [performance results](docs/performance.md).
 
 ## Set up (Windows PowerShell, Python 3.14)
 
@@ -23,6 +23,7 @@ py -3.14 -m venv .venv
 .venv\Scripts\python src/run_payment_matching.py
 .venv\Scripts\python src/run_reconciliation.py
 .venv\Scripts\python src/run_exceptions.py
+.venv\Scripts\python src/run_performance.py
 ```
 
 ## Folders
