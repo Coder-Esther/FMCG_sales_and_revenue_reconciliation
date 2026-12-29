@@ -4,7 +4,7 @@
 
 An FMCG distributor's sales, warehouse and payment records disagree. This project works out what was really sold, what was paid, who still owes money and where money is being lost.
 
-**Status:** stage 8 of 11 (performance) is complete. See the [problems found](docs/data_profile.md), the [cleaning log](docs/cleaning_log.md), the [sales checks](docs/sales_checks.md), the [payment matching](docs/payment_matching.md), the [reconciliation](docs/reconciliation.md), the [exceptions and overdue debt](docs/exceptions_and_debt.md) and the [performance results](docs/performance.md).
+**Status:** stage 9 of 11 (answer key check) is complete. See the [problems found](docs/data_profile.md), the [cleaning log](docs/cleaning_log.md), the [sales checks](docs/sales_checks.md), the [payment matching](docs/payment_matching.md), the [reconciliation](docs/reconciliation.md), the [exceptions and overdue debt](docs/exceptions_and_debt.md), the [performance results](docs/performance.md) and the [answer key check](docs/key_check.md).
 
 ## Set up (Windows PowerShell, Python 3.14)
 

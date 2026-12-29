@@ -24,6 +24,7 @@ Categories mean different things. Do not add them together. The full list is in 
 | Under-billing | Discount above approved | Strong | 40 | 216,790.40 |
 | Under-billing | Old price used | Strong | 45 | 131,039.90 |
 | Under-billing | Line total too low | Strong | 13 | 17,868.86 |
+| Unpaid debt | Old invoice, nothing received | Strong | 28 | 2,755,871.90 |
 | Unpaid debt | Unexplained short payment | Unclear | 30 | 611,399.00 |
 
 ## Suggested actions
@@ -44,6 +45,7 @@ Categories mean different things. Do not add them together. The full list is in 
 | Customer paid an overcharge | Refund the difference or use it against another invoice |
 | Payment not matched | Ask the customer which invoice this pays |
 | Unexplained short payment | Ask the customer why less was paid. There may be a dispute we have not recorded |
+| Old invoice, nothing received | Contact the customer, confirm they received the goods and agree a payment date |
 | Invoiced at year-end, not yet delivered | Confirm the goods were delivered in January and decide which year the sale belongs to |
 
 ## Check against stage 6

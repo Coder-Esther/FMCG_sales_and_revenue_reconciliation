@@ -93,3 +93,20 @@ def test_invoice_due_on_the_reporting_date_is_not_overdue(con):
         "SELECT DISTINCT age_band FROM invoice_ageing WHERE due_date = DATE '2025-12-31'"
     ).fetchall()
     assert bands == [("1. Not due",)]
+
+
+def test_old_unpaid_invoices_are_listed_once(con):
+    # Every invoice over 90 days overdue with no payment is either here or a reversed payment.
+    listed = one_value(
+        con, "SELECT count(*) FROM exceptions WHERE exception_type = 'Old invoice, nothing received'"
+    )
+    reversed_payments = one_value(
+        con,
+        """
+        SELECT count(*) FROM invoice_ageing WHERE days_overdue > 90 AND received = 0
+          AND invoice_no IN (SELECT clean_reference(typed_reference) FROM clean_payments WHERE is_reversed)
+        """,
+    )
+    assert listed + reversed_payments == one_value(
+        con, "SELECT count(*) FROM invoice_ageing WHERE days_overdue > 90 AND received = 0"
+    )

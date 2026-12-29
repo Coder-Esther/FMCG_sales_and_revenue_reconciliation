@@ -18,6 +18,7 @@ INSERT INTO exception_actions VALUES
 ('Customer paid an overcharge',  'Strong',  'Refund the difference or use it against another invoice'),
 ('Payment not matched',          'Unclear', 'Ask the customer which invoice this pays'),
 ('Unexplained short payment',    'Unclear', 'Ask the customer why less was paid. There may be a dispute we have not recorded'),
+('Old invoice, nothing received', 'Strong', 'Contact the customer, confirm they received the goods and agree a payment date'),
 ('Invoiced at year-end, not yet delivered', 'Unclear', 'Confirm the goods were delivered in January and decide which year the sale belongs to');
 
 
@@ -83,6 +84,18 @@ WITH found AS (
     WHERE received > 0 AND unpaid > 0
       AND abs(received - correct_amount * 0.6) > 1
       AND abs(received - correct_amount * 0.4) > 1
+
+    UNION ALL
+    -- Added in stage 9. Late payment is normal here, but more than 90 days with no payment
+    -- at all is not. Reversed payments are already listed above, so they are left out.
+    SELECT 'Old invoice, nothing received', 'Unpaid debt', invoice_no, distributor_id, sales_rep,
+           invoice_date, unpaid,
+           'Due ' || due_date || ', ' || (DATE '2025-12-31' - due_date) || ' days overdue, no payment received'
+    FROM invoice_balances
+    WHERE received = 0 AND unpaid > 0
+      AND DATE '2025-12-31' - due_date > 90
+      AND invoice_no NOT IN (SELECT clean_reference(typed_reference) FROM clean_payments
+                             WHERE is_reversed AND clean_reference(typed_reference) IS NOT NULL)
 )
 SELECT 'EX-' || lpad((row_number() OVER (
            ORDER BY f.category, f.exception_type, f.kes_value DESC, f.reference, f.evidence))::VARCHAR, 4, '0')
