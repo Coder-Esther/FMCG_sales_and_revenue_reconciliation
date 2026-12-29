@@ -1,0 +1,11 @@
+{
+  "bank_payments.csv": "33897ab3e08e8409e71b6ab646b2651a620e89eb3f104a2e14fa476d198a6563",
+  "credit_notes.csv": "363eeaef86edc52f5b8e7f2cce964ef5598428ec1464b89eab94a27c6b14b363",
+  "deliveries.csv": "8ecf4765f06ca702ee0af214d4bd28e8a7e45f8f26a9cbdad4ec63874e5fffc0",
+  "distributors.csv": "e7e5f490e4bc259feabed52ecd5a83a7be714fecf185826c0842d6312bb34991",
+  "monthly_targets.csv": "76f0e893b7727c1306e7439d076fcf03e27fb44ffcbccff6f5c56436470f20ff",
+  "mpesa_payments.csv": "043e3529a0c297126f53d5743d6b5b93af656f7d1155ee94eb412567967a8cda",
+  "price_list.csv": "432da92d10c32544d8af45fbbdf4f7c1487ceca5f9227f2382bd49734eb0ae05",
+  "products.csv": "177a16614e65543270d5312be38195c9e6349e1cccfa159f46e83b41ceaf6f54",
+  "sales_invoices.csv": "c0fbbb4e1ba3d26df1bcfc31f82e5404faa8606cec24c36cbb703b99c49f4bb2"
+}

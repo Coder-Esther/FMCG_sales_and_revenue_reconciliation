@@ -1,0 +1,3 @@
+# Store raw CSVs byte for byte. Without this, Git on Windows can change
+# line endings, and the file fingerprints would stop matching.
+data/raw/*.csv -text

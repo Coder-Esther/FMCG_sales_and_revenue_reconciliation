@@ -1,0 +1,15 @@
+# Virtual environment: rebuilt from requirements.txt
+.venv/
+
+# Python and pytest leftovers
+__pycache__/
+.pytest_cache/
+
+# DuckDB database: rebuilt by running the code
+*.duckdb
+*.duckdb.wal
+
+# Zip files, and the answer key in any form
+*.zip
+*answer_key*
+*answer-key*

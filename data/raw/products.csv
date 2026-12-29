@@ -1,0 +1,31 @@
+product_code,product_name,category,unit_cost
+P001,Maize Flour 2kg x12,Flour,1304
+P002,Wheat Flour 2kg x12,Flour,1571
+P003,Chapati Flour 2kg x12,Flour,1639
+P004,Porridge Flour 1kg x12,Flour,1052
+P005,Cooking Oil 1L x12,Oils,2715
+P006,Cooking Oil 3L x6,Oils,4369
+P007,Cooking Fat 500g x24,Oils,3314
+P008,Margarine 250g x24,Oils,2265
+P009,White Sugar 1kg x20,Sugar,2378
+P010,Brown Sugar 1kg x20,Sugar,2165
+P011,Tea Leaves 250g x24,Beverages,2262
+P012,Instant Coffee 50g x24,Beverages,2740
+P013,Drinking Chocolate 200g x12,Beverages,1801
+P014,Mango Juice 1L x12,Beverages,1319
+P015,Drinking Water 500ml x24,Beverages,485
+P016,Soda 500ml x12,Beverages,548
+P017,Bar Soap 800g x10,Home Care,1416
+P018,Washing Powder 1kg x12,Home Care,2350
+P019,Dishwashing Liquid 750ml x12,Home Care,1726
+P020,Bleach 750ml x12,Home Care,1174
+P021,Toilet Paper 10pk x4,Home Care,1089
+P022,Bathing Soap 125g x48,Personal Care,3356
+P023,Toothpaste 100ml x24,Personal Care,2835
+P024,Petroleum Jelly 250ml x12,Personal Care,1674
+P025,Body Lotion 400ml x12,Personal Care,3033
+P026,Sanitary Pads 8s x24,Personal Care,1568
+P027,Salt 1kg x20,Foods,470
+P028,Rice 2kg x10,Foods,3046
+P029,Spaghetti 500g x20,Foods,1522
+P030,Tomato Paste 70g x50,Foods,1166

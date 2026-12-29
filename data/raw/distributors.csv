@@ -1,0 +1,41 @@
+distributor_id,distributor_name,county,region,sales_rep,credit_days,approved_discount_pct
+D001,Zawadi Distributors Ltd,Nairobi,Nairobi,REP01,14,5
+D002,Tumaini Enterprises Ltd,Kiambu,Central,REP02,30,0
+D003,Ushindi Distributors Ltd,Mombasa,Coast,REP03,30,2
+D004,Jirani Supplies Ltd,Nakuru,Rift Valley,REP04,30,2
+D005,Ufanisi Traders Ltd,Kisumu,Western,REP05,30,5
+D006,Imara Traders Ltd,Uasin Gishu,Rift Valley,REP06,14,5
+D007,Bidii Enterprises Ltd,Machakos,Eastern,REP07,45,2
+D008,Heshima Enterprises Ltd,Nyeri,Central,REP08,30,0
+D009,Ushindi Wholesalers Ltd,Meru,Eastern,REP09,30,2
+D010,Faraja Distributors Ltd,Kakamega,Western,REP10,30,2
+D011,Shujaa Distributors Ltd,Kilifi,Coast,REP01,30,5
+D012,Baraka Traders Ltd,Kajiado,Rift Valley,REP02,45,5
+D013,Furaha Enterprises Ltd,Nairobi,Nairobi,REP03,30,2
+D014,Makini Enterprises Ltd,Kiambu,Central,REP04,30,5
+D015,Ushindi Traders Ltd,Mombasa,Coast,REP05,14,2
+D016,Makini Traders Ltd,Nakuru,Rift Valley,REP06,30,3
+D017,Heshima Supplies Ltd,Kisumu,Western,REP07,14,0
+D018,Shujaa Traders Ltd,Uasin Gishu,Rift Valley,REP08,30,5
+D019,Ushindi Supplies Ltd,Machakos,Eastern,REP09,14,5
+D020,Jirani Enterprises Ltd,Nyeri,Central,REP10,30,0
+D021,Fanaka Enterprises Ltd,Meru,Eastern,REP01,30,0
+D022,Zawadi Enterprises Ltd,Kakamega,Western,REP02,45,5
+D023,Furaha Supplies Ltd,Kilifi,Coast,REP03,30,5
+D024,Bidii Traders Ltd,Kajiado,Rift Valley,REP04,30,0
+D025,Neema Distributors Ltd,Nairobi,Nairobi,REP05,14,2
+D026,Imara Enterprises Ltd,Kiambu,Central,REP06,45,5
+D027,Baraka Supplies Ltd,Mombasa,Coast,REP07,14,3
+D028,Ufanisi Distributors Ltd,Nakuru,Rift Valley,REP08,45,0
+D029,Amani Wholesalers Ltd,Kisumu,Western,REP09,14,0
+D030,Baraka Enterprises Ltd,Uasin Gishu,Rift Valley,REP10,45,5
+D031,Pamoja Distributors Ltd,Machakos,Eastern,REP01,30,0
+D032,Faraja Supplies Ltd,Nyeri,Central,REP02,30,5
+D033,Bidii Supplies Ltd,Meru,Eastern,REP03,45,2
+D034,Pamoja Wholesalers Ltd,Kakamega,Western,REP04,30,2
+D035,Ufanisi Enterprises Ltd,Kilifi,Coast,REP05,45,0
+D036,Hodari Distributors Ltd,Kajiado,Rift Valley,REP06,30,2
+D037,Faraja Traders Ltd,Nairobi,Nairobi,REP07,14,2
+D038,Jirani Distributors Ltd,Kiambu,Central,REP08,45,0
+D039,Neema Wholesalers Ltd,Mombasa,Coast,REP09,30,5
+D040,Ufanisi Supplies Ltd,Nakuru,Rift Valley,REP10,30,0
