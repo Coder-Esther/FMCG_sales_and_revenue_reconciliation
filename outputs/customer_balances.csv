@@ -1,0 +1,41 @@
+distributor_id,distributor_name,region,correct_net_sales,receipts_matched,owes_us,we_may_owe,receipts_under_review
+D022,Zawadi Enterprises Ltd,Western,32064320.2,22558867.6,9686173.0,180720.4,0.0
+D007,Bidii Enterprises Ltd,Eastern,26429454.8,20349015.4,6469734.6,389295.2,0.0
+D035,Ufanisi Enterprises Ltd,Coast,31019893.6,25670204.6,5726951.0,377262.0,0.0
+D012,Baraka Traders Ltd,Rift Valley,31146837.07,25961145.57,5222171.5,36480.0,0.0
+D009,Ushindi Wholesalers Ltd,Eastern,27561769.0,25040612.6,2542583.12,21426.72,0.0
+D011,Shujaa Distributors Ltd,Coast,12702127.0,10202155.5,2499971.5,0.0,0.0
+D019,Ushindi Supplies Ltd,Eastern,31388831.2,29157188.1,2231643.1,0.0,0.0
+D030,Baraka Enterprises Ltd,Rift Valley,7592306.8,5769124.8,1850580.0,27398.0,0.0
+D003,Ushindi Distributors Ltd,Coast,5851021.4,4043955.0,1807066.4,0.0,0.0
+D031,Pamoja Distributors Ltd,Eastern,7875341.0,6068301.0,1807040.0,0.0,0.0
+D008,Heshima Enterprises Ltd,Central,5536004.0,4131764.0,1620780.0,216540.0,0.0
+D037,Faraja Traders Ltd,Nairobi,8220310.56,6682723.36,1537587.2,0.0,0.0
+D029,Amani Wholesalers Ltd,Western,29001082.4,27473110.4,1536396.0,8424.0,0.0
+D023,Furaha Supplies Ltd,Coast,6743508.5,5264520.0,1478988.5,0.0,0.0
+D039,Neema Wholesalers Ltd,Coast,6697537.0,5353410.5,1344126.5,0.0,0.0
+D027,Baraka Supplies Ltd,Coast,11267263.2,9956308.2,1310955.0,0.0,0.0
+D026,Imara Enterprises Ltd,Central,4695441.5,3441099.5,1254342.0,0.0,0.0
+D002,Tumaini Enterprises Ltd,Central,4636899.2,3396479.2,1240420.0,0.0,0.0
+D005,Ufanisi Traders Ltd,Western,11995316.5,10979947.0,1108754.5,93385.0,0.0
+D015,Ushindi Traders Ltd,Coast,3630695.8,2587211.4,1043484.4,0.0,0.0
+D038,Jirani Distributors Ltd,Central,3298700.0,2394901.0,913159.0,9360.0,0.0
+D024,Bidii Traders Ltd,Rift Valley,6691275.0,5847947.0,844010.0,682.0,0.0
+D016,Makini Traders Ltd,Rift Valley,3376769.3,2555499.4,821269.9,0.0,0.0
+D020,Jirani Enterprises Ltd,Central,6907062.0,6093089.0,813973.0,0.0,0.0
+D004,Jirani Supplies Ltd,Rift Valley,3433342.2,2714218.2,719124.0,0.0,0.0
+D040,Ufanisi Supplies Ltd,Rift Valley,4307206.0,3643276.0,663930.0,0.0,0.0
+D006,Imara Traders Ltd,Rift Valley,4248020.5,3661578.2,593945.4,7503.1,0.0
+D014,Makini Enterprises Ltd,Central,5352495.7,4894769.6,457726.1,0.0,37819.5
+D028,Ufanisi Distributors Ltd,Rift Valley,1408830.0,1032760.0,376070.0,0.0,0.0
+D021,Fanaka Enterprises Ltd,Eastern,1753880.0,1432557.0,371623.0,50300.0,0.0
+D001,Zawadi Distributors Ltd,Nairobi,11481500.5,11156180.4,359406.1,34086.0,0.0
+D032,Faraja Supplies Ltd,Central,1490426.5,1205759.0,345714.5,61047.0,0.0
+D034,Pamoja Wholesalers Ltd,Western,1100090.2,849141.6,250948.6,0.0,0.0
+D013,Furaha Enterprises Ltd,Nairobi,1177062.81,944553.4,232509.41,0.0,0.0
+D010,Faraja Distributors Ltd,Western,1539295.8,1332106.96,209093.96,1905.12,0.0
+D033,Bidii Supplies Ltd,Eastern,1439502.4,1231703.2,207799.2,0.0,0.0
+D017,Heshima Supplies Ltd,Western,4445240.0,4267096.0,178144.0,0.0,0.0
+D018,Shujaa Traders Ltd,Rift Valley,1705125.5,1533593.5,171532.0,0.0,0.0
+D036,Hodari Distributors Ltd,Rift Valley,1413532.4,1306048.4,112893.6,5409.6,0.0
+D025,Neema Distributors Ltd,Nairobi,1683639.6,1585902.24,97737.36,0.0,0.0

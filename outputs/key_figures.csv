@@ -1,0 +1,7 @@
+figure_no,figure,meaning,kes
+1,Under-billing,Goods sold for less than they should have been,365699.16
+2,Possible under-billing,"Deliveries with no invoice (estimate, to investigate)",582168.1
+3,Overstated sales,"Copied lines, suspected repeats, totals too high and uncredited short deliveries",5001753.72
+4,Overstated receipts,Copied and reversed M-Pesa rows,1844226.2
+5,Money that may be owed to customers,Paid above the correct invoice amount,1521224.14
+6,Unpaid invoices,"Owed to us at 31 December 2025, due or not yet due",62060357.45

@@ -1,0 +1,26 @@
+bridge,step_no,kind,step,kes,running_total,difference
+1. Sales,1,start,Sales in the raw invoice file,380825246.76,380825246.76,
+1. Sales,2,change,Remove exact copies of invoice lines,-1556078.0,379269168.76,
+1. Sales,3,change,Remove suspected repeat invoices,-3066172.8,376202995.96,
+1. Sales,4,change,Correct line totals that were too high,-55363.82,376147632.14,
+1. Sales,5,change,Less credit notes issued,-1514535.9,374633096.24,
+1. Sales,6,change,Less short deliveries with no credit note,-324139.1,374308957.14,
+1. Sales,7,total,Correct net sales,374308957.14,374308957.14,0.0
+2. Receipts,1,start,Receipts in the raw M-Pesa and bank files,315651869.53,315651869.53,
+2. Receipts,2,change,Remove exact copies of M-Pesa rows,-1196975.3,314454894.23,
+2. Receipts,3,change,Remove reversed M-Pesa receipts,-647250.9,313807643.33,
+2. Receipts,4,total,Valid receipts (money really received),313807643.33,313807643.33,0.0
+2. Receipts,5,change,Less paid above the correct invoice amount,-1521224.14,312286419.19,
+2. Receipts,6,change,Less received but not matched to an invoice,-37819.5,312248599.69,
+2. Receipts,7,total,Receipts that pay for correct sales,312248599.69,312248599.69,0.0
+3. Warehouse,1,start,Correct net sales,374308957.14,374308957.14,
+3. Warehouse,2,change,Less year-end invoices not yet delivered,-4674458.8,369634498.34,
+3. Warehouse,3,change,"Add back goods delivered, then returned, damaged or expired",573845.1,370208343.44,
+3. Warehouse,4,change,Add line totals that were billed too low,17868.86,370226212.3,
+3. Warehouse,5,change,Add deliveries with no invoice (estimated value),582168.1,370808380.4,
+3. Warehouse,6,total,Value of goods delivered,370808380.4,370808380.4,0.0
+4. Amount owed,1,start,Correct net sales,374308957.14,374308957.14,
+4. Amount owed,2,change,Less valid receipts,-313807643.33,60501313.81,
+4. Amount owed,3,change,Add back overpayments (they do not reduce what others owe),1521224.14,62022537.95,
+4. Amount owed,4,change,Add back the receipt still under review,37819.5,62060357.45,
+4. Amount owed,5,total,Unpaid invoices at 31 December 2025,62060357.45,62060357.45,0.0
