@@ -1,0 +1,17 @@
+exception_type,exception_category,strength,suggested_action
+Copied M-Pesa row,Overstated receipts,Strong,Remove the copy and check how the statement was imported
+Copied invoice line,Overstated sales,Strong,Remove the copy from the sales report and find out how it was loaded twice
+Customer paid an overcharge,Money that may be owed to customers,Strong,Refund the difference or use it against another invoice
+Delivery with no invoice,Possible under-billing,Likely,Find the signed delivery note and invoice the customer if the goods were received
+Discount above approved,Under-billing,Strong,Ask who approved the discount and record the approval
+"Invoiced at year-end, not yet delivered",Timing,Unclear,Confirm the goods were delivered in January and decide which year the sale belongs to
+Line total too high,Overstated sales,Strong,Correct the invoice and credit the customer
+Line total too low,Under-billing,Strong,Correct the invoice and decide whether to bill the difference
+"Old invoice, nothing received",Unpaid debt,Strong,"Contact the customer, confirm they received the goods and agree a payment date"
+Old price used,Under-billing,Strong,"Check whether the old price was agreed. If not, update the price in the system"
+Payment not matched,Unallocated receipts,Unclear,Ask the customer which invoice this pays
+Reversed M-Pesa receipt,Overstated receipts,Strong,Do not count as paid. Confirm whether the customer has paid again
+Short delivery not credited,Overstated sales,Strong,"Check the signed delivery note, then issue a credit note"
+Suspected double payment,Money that may be owed to customers,Likely,"Confirm with the customer, then refund or use against another invoice"
+Suspected repeat invoice,Overstated sales,Likely,"Ask the sales rep and customer whether there was a second order. If not, cancel the invoice"
+Unexplained short payment,Unpaid debt,Unclear,Ask the customer why less was paid. There may be a dispute we have not recorded

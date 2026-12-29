@@ -1,0 +1,31 @@
+product_code,product_name,product_category
+P001,Maize Flour 2kg x12,Flour
+P002,Wheat Flour 2kg x12,Flour
+P003,Chapati Flour 2kg x12,Flour
+P004,Porridge Flour 1kg x12,Flour
+P005,Cooking Oil 1L x12,Oils
+P006,Cooking Oil 3L x6,Oils
+P007,Cooking Fat 500g x24,Oils
+P008,Margarine 250g x24,Oils
+P009,White Sugar 1kg x20,Sugar
+P010,Brown Sugar 1kg x20,Sugar
+P011,Tea Leaves 250g x24,Beverages
+P012,Instant Coffee 50g x24,Beverages
+P013,Drinking Chocolate 200g x12,Beverages
+P014,Mango Juice 1L x12,Beverages
+P015,Drinking Water 500ml x24,Beverages
+P016,Soda 500ml x12,Beverages
+P017,Bar Soap 800g x10,Home Care
+P018,Washing Powder 1kg x12,Home Care
+P019,Dishwashing Liquid 750ml x12,Home Care
+P020,Bleach 750ml x12,Home Care
+P021,Toilet Paper 10pk x4,Home Care
+P022,Bathing Soap 125g x48,Personal Care
+P023,Toothpaste 100ml x24,Personal Care
+P024,Petroleum Jelly 250ml x12,Personal Care
+P025,Body Lotion 400ml x12,Personal Care
+P026,Sanitary Pads 8s x24,Personal Care
+P027,Salt 1kg x20,Foods
+P028,Rice 2kg x10,Foods
+P029,Spaghetti 500g x20,Foods
+P030,Tomato Paste 70g x50,Foods

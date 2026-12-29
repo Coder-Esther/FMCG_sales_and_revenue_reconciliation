@@ -1,0 +1,132 @@
+// All measures for the dashboard. See docs/power_bi_guide.md for how to add them.
+// Names use spaces (Net Sales) and columns use underscores (net_sales), so they never clash.
+
+DEFINE
+
+    // ---- Sales and margin -------------------------------------------------------------
+    MEASURE fact_sales[Net Sales] = SUM ( fact_sales[net_sales] )
+
+    // Targets are not set by product, so show nothing when a product is chosen.
+    MEASURE fact_targets[Sales Target] =
+        IF ( ISCROSSFILTERED ( dim_product[product_code] ), BLANK (), SUM ( fact_targets[sales_target] ) )
+
+    MEASURE fact_targets[Target %] = DIVIDE ( [Net Sales], [Sales Target] )
+
+    MEASURE fact_sales[Gross Margin] = SUM ( fact_sales[net_sales] ) - SUM ( fact_sales[cost] )
+
+    // Divide the totals. Never average the margin % of each row.
+    MEASURE fact_sales[Margin %] = DIVIDE ( [Gross Margin], [Net Sales] )
+
+    MEASURE fact_sales[Returns KES] = SUM ( fact_sales[returns_value] )
+
+    MEASURE fact_sales[Returns %] = DIVIDE ( [Returns KES], SUM ( fact_sales[sales_before_credits] ) )
+
+    // ---- Receipts and payment speed ------------------------------------------------------
+    MEASURE fact_payments[Valid Receipts] =
+        CALCULATE ( SUM ( fact_payments[amount] ), fact_payments[status] <> "Reversed" )
+
+    MEASURE fact_payments[Receipts To Review] =
+        CALCULATE ( SUM ( fact_payments[amount] ), fact_payments[status] = "Review" )
+
+    // Weighted by KES: large payments count for more.
+    MEASURE fact_payments[Avg Days To Pay] =
+        DIVIDE (
+            SUMX ( FILTER ( fact_payments, fact_payments[used_for_speed] = 1 ),
+                   fact_payments[amount] * fact_payments[days_to_pay] ),
+            CALCULATE ( SUM ( fact_payments[amount] ), fact_payments[used_for_speed] = 1 )
+        )
+
+    MEASURE fact_payments[Avg Days Late] =
+        DIVIDE (
+            SUMX ( FILTER ( fact_payments, fact_payments[used_for_speed] = 1 ),
+                   fact_payments[amount] * fact_payments[days_after_due] ),
+            CALCULATE ( SUM ( fact_payments[amount] ), fact_payments[used_for_speed] = 1 )
+        )
+
+    MEASURE fact_payments[Paid On Time %] =
+        DIVIDE (
+            CALCULATE ( SUM ( fact_payments[amount] ),
+                        fact_payments[used_for_speed] = 1, fact_payments[days_after_due] <= 0 ),
+            CALCULATE ( SUM ( fact_payments[amount] ), fact_payments[used_for_speed] = 1 )
+        )
+
+    // ---- Debt at 31 December 2025 -----------------------------------------------------------
+    MEASURE fact_invoices[Unpaid Total] = SUM ( fact_invoices[unpaid] )
+
+    MEASURE fact_invoices[Overdue] =
+        CALCULATE ( SUM ( fact_invoices[unpaid] ), fact_invoices[days_overdue] > 0 )
+
+    MEASURE fact_invoices[Overdue %] = DIVIDE ( [Overdue], [Unpaid Total] )
+
+    MEASURE fact_invoices[Over 90 Days] =
+        CALCULATE ( SUM ( fact_invoices[unpaid] ), fact_invoices[days_overdue] > 90 )
+
+    MEASURE fact_invoices[Customers Overdue] =
+        CALCULATE ( DISTINCTCOUNT ( fact_invoices[distributor_id] ), fact_invoices[days_overdue] > 0 )
+
+    // Shown beside debt and never subtracted from it.
+    MEASURE fact_invoices[May Owe Customers] = SUM ( fact_invoices[overpaid] )
+
+    // ---- Exceptions -----------------------------------------------------------------------------
+    MEASURE fact_exceptions[Exception Count] = COUNTROWS ( fact_exceptions )
+
+    // Blank unless ONE category is in view, so the categories can never be added together.
+    MEASURE fact_exceptions[Exception KES] =
+        IF ( HASONEVALUE ( dim_exception_type[exception_category] ), SUM ( fact_exceptions[kes_value] ) )
+
+    MEASURE fact_exceptions[Under-billing] =
+        CALCULATE ( SUM ( fact_exceptions[kes_value] ),
+                    dim_exception_type[exception_category] = "Under-billing" )
+
+    MEASURE fact_exceptions[Possible Under-billing] =
+        CALCULATE ( SUM ( fact_exceptions[kes_value] ),
+                    dim_exception_type[exception_category] = "Possible under-billing" )
+
+    MEASURE fact_exceptions[Overstated Sales] =
+        CALCULATE ( SUM ( fact_exceptions[kes_value] ),
+                    dim_exception_type[exception_category] = "Overstated sales" )
+
+    MEASURE fact_exceptions[Overstated Receipts] =
+        CALCULATE ( SUM ( fact_exceptions[kes_value] ),
+                    dim_exception_type[exception_category] = "Overstated receipts" )
+
+    // ---- Reconciliation bridges ---------------------------------------------------------------------
+    // Blank in a table's total row, because adding totals to their own steps means nothing.
+    MEASURE bridge_steps[Bridge KES] =
+        IF ( HASONEVALUE ( bridge_steps[step_label] ), SUM ( bridge_steps[kes] ) )
+
+    MEASURE bridge_steps[Bridge Change] =
+        CALCULATE ( SUM ( bridge_steps[kes] ), bridge_steps[kind] = "change" )
+
+    // Must be zero. Anything else means the reconciliation does not add up.
+    MEASURE bridge_steps[Bridge Check] = MAXX ( bridge_steps, ABS ( bridge_steps[difference] ) )
+
+// Shows every measure once, to compare with docs/power_bi_check_values.md
+EVALUATE
+{
+    ( 1, "Net Sales", [Net Sales] ),
+    ( 2, "Sales Target", [Sales Target] ),
+    ( 3, "Target %", [Target %] ),
+    ( 4, "Gross Margin", [Gross Margin] ),
+    ( 5, "Margin %", [Margin %] ),
+    ( 6, "Returns KES", [Returns KES] ),
+    ( 7, "Returns %", [Returns %] ),
+    ( 8, "Valid Receipts", [Valid Receipts] ),
+    ( 9, "Receipts To Review", [Receipts To Review] ),
+    ( 10, "Avg Days To Pay", [Avg Days To Pay] ),
+    ( 11, "Avg Days Late", [Avg Days Late] ),
+    ( 12, "Paid On Time %", [Paid On Time %] ),
+    ( 13, "Unpaid Total", [Unpaid Total] ),
+    ( 14, "Overdue", [Overdue] ),
+    ( 15, "Overdue %", [Overdue %] ),
+    ( 16, "Over 90 Days", [Over 90 Days] ),
+    ( 17, "Customers Overdue", [Customers Overdue] ),
+    ( 18, "May Owe Customers", [May Owe Customers] ),
+    ( 19, "Under-billing", [Under-billing] ),
+    ( 20, "Possible Under-billing", [Possible Under-billing] ),
+    ( 21, "Overstated Sales", [Overstated Sales] ),
+    ( 22, "Overstated Receipts", [Overstated Receipts] ),
+    ( 23, "Exception Count", [Exception Count] ),
+    ( 24, "Bridge Check", [Bridge Check] )
+}
+ORDER BY [Value1]
